@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>CyberShield URL Guard</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      width: 320px;
+      margin: 0;
+      padding: 20px;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+      color: #e2e8f0;
+    }
+    h1 {
+      font-size: 18px;
+      margin: 0 0 16px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .shield-icon { font-size: 24px; }
+    label { display: block; font-size: 12px; margin-bottom: 4px; color: #94a3b8; }
+    input {
+      width: 100%;
+      padding: 10px 12px;
+      margin-bottom: 16px;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      background: #1e293b;
+      color: #e2e8f0;
+      font-size: 13px;
+    }
+    input:focus { outline: none; border-color: #3b82f6; }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #3b82f6;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: #2563eb; }
+    .footer { margin-top: 16px; font-size: 11px; color: #64748b; text-align: center; }
+  </style>
+</head>
+<body>
+  <h1><span class="shield-icon">🛡️</span> CyberShield URL Guard</h1>
+  <label for="backend">Backend API URL</label>
+  <input type="url" id="backend" placeholder="http://localhost:5000">
+  <button id="save">Save Settings</button>
+  <p class="footer">Hover over links to see real-time risk analysis</p>
+  <script src="popup.js"></script>
+</body>
+</html>
